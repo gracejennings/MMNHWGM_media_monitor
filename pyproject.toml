@@ -1,0 +1,20 @@
+[build-system]
+requires = [hatchling >= 1.16]
+build-backend = "hatchling.build"
+
+[project]
+name = "MMNHWGM_media_monitor"
+dynamic = ["version"]
+requires-python = ">=3.12"
+dependencies = [
+]
+authors = [
+	{name = "Grace Jennings", email = "graceejennings@gmail.com"},
+]
+description = "This project tracks Missing and Murdered Native Hawaiian Women, Girls, and Māhū."
+readme = "README.md"
+license = "MIT"
+
+[project.urls]
+repository = "https://github.com/gracejennings/MMNHWGM_media_monitor"
+film = "https://angeliqueaxelrode.com/pule/"
