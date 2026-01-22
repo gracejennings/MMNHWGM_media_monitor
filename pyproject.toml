@@ -7,6 +7,10 @@ name = "MMNHWGM_media_monitor"
 dynamic = ["version"]
 requires-python = ">=3.12"
 dependencies = [
+	"selenium >= 4.40.0",
+	"requests >= 2.32.0",
+	"webdriver_manager",
+	"fake_useragent",
 ]
 authors = [
 	{name = "Grace Jennings", email = "graceejennings@gmail.com"},

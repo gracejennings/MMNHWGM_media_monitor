@@ -1,0 +1,46 @@
+sources:
+  hawaii_news_now:
+    display_name: "Hawaii News Now"
+    country: "US"
+    region: "Hawaii"
+
+    enabled: true
+
+    type: "news_website"
+
+    base_url: "https://www.hawaiinewsnow.com"
+
+    scraping:
+      method: "html"
+      rate_limit_seconds: 2.0
+
+    search:
+      supported: false
+      strategy: "site_search"
+      search_url: "" # TODO: they dont ahve a search page just the button on thier homepage
+      query_param: "q"
+      pagination:
+        type: "page"
+        param: "page"
+        start: 1
+        max_pages: 50
+
+    archive:
+      supported: true
+      strategy: "search_backfill"
+      earliest_date: # TODO: figure out earliest date we care about
+
+    parsing:
+      article:
+        title_selector: "h1"
+        body_selector: "div.article-body"
+        author_selector: ".author"
+        published_date_selector: "time"
+        published_date_attr: "datetime"
+
+    output:
+      default_language: "en"
+      timezone: "Pacific/Honolulu"
+
+    notes: >
+      Hawaii News Now is the initial pilot source.
